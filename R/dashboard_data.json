@@ -133,7 +133,7 @@
       "title": "Czech Uni - Douglas-fir field data request",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0214 - Aditya Ganesh - Czech Uni - Douglas-fir field data request",
       "last_update": "2026-11-05",
-      "last_note": "This work is in progress. The scope of this request needs to be deterined and work planned in.",
+      "last_note": "This work is in progress. The scope of this request needs to be determined and work planned in.",
       "status": "Active",
       "age_days": 53,
       "days_open": 28
@@ -790,7 +790,7 @@
         },
         {
           "date": "2026-11-05",
-          "text": "This work is in progress. The scope of this request needs to be deterined and work planned in."
+          "text": "This work is in progress. The scope of this request needs to be determined and work planned in."
         }
       ]
     },
@@ -1495,5 +1495,5 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/TOW0034 - Naomi Mervin - FS - Regional breakdown by MCA"
     }
   ],
-  "exported_at": "2026-11-30 09:01:20"
+  "exported_at": "2026-11-30 13:01:15"
 }
