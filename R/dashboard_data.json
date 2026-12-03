@@ -9,7 +9,7 @@
       "last_note": "CB spoke to Vera and she is going to pass this work onto Niamh (NG) who will be working on it in the next couple weeks. using the on_hold status until then",
       "responsible": "CB",
       "status": "Active",
-      "age_days": 271,
+      "age_days": 272,
       "days_open": 187
     },
     {
@@ -21,7 +21,7 @@
       "last_note": "email from Forest services requesting info on the area for the inspection, replied. AD",
       "responsible": "AD",
       "status": "Active",
-      "age_days": 159,
+      "age_days": 160,
       "days_open": 146
     },
     {
@@ -33,7 +33,7 @@
       "last_note": "David acknowledged receipt of email. Will close ticket once SF sends the data for the second area. AD",
       "responsible": "SF",
       "status": "Active",
-      "age_days": 30,
+      "age_days": 31,
       "days_open": 18
     },
     {
@@ -44,7 +44,7 @@
       "last_update": "2026-10-08",
       "last_note": "Ongoing",
       "status": "Active",
-      "age_days": 322,
+      "age_days": 323,
       "days_open": 267
     },
     {
@@ -56,7 +56,7 @@
       "last_note": "DB to chase VC. Putting on hold.",
       "responsible": "VC",
       "status": "On Hold",
-      "age_days": 313,
+      "age_days": 314,
       "days_open": 229
     },
     {
@@ -68,7 +68,7 @@
       "last_note": "Chloe M wrote data sharing licence agreement and shared with Harold and Gert-Jan for signing before upload of data. ",
       "responsible": "M",
       "status": "Active",
-      "age_days": 209,
+      "age_days": 210,
       "days_open": 196
     },
     {
@@ -79,7 +79,7 @@
       "last_update": "2026-11-17",
       "last_note": "This ticket is on hold and would require more work which cannot be completed at this time. Some initial answers have been given but any analysis would take time.",
       "status": "On Hold",
-      "age_days": 159,
+      "age_days": 160,
       "days_open": 144
     },
     {
@@ -91,7 +91,7 @@
       "last_note": "Rob responded to Duncan and provided the data requested. Karolina QA'd Rob's work. Duncan confirmed receipt of the data - waiting to see if any follow-up. Suggest close next meeting if no response.",
       "responsible": "QA",
       "status": "Meeting Arranged",
-      "age_days": 121,
+      "age_days": 122,
       "days_open": 108
     },
     {
@@ -102,7 +102,7 @@
       "last_update": "2026-11-05",
       "last_note": "Dave, Lesley, Vanessza to hold a meeting on Biomass. Dave to plan meeting in. ",
       "status": "Meeting Arranged",
-      "age_days": 65,
+      "age_days": 66,
       "days_open": 38
     },
     {
@@ -111,10 +111,10 @@
       "title": "Total area managed by CCF",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0211 - Sonia Lorenzo - Total area managed by CCF",
       "last_update": "2026-12-01",
-      "last_note": "Updated Mirabelle with some information around CCF that we have. Expect to close if nothing comes back",
+      "last_note": "Updated Sonia based on Mirabelle's input, with some information around CCF that we have. Expect to close if nothing comes back.",
       "responsible": "CCF",
       "status": "Active",
-      "age_days": 65,
+      "age_days": 66,
       "days_open": 64
     },
     {
@@ -125,7 +125,7 @@
       "last_update": "2026-12-02",
       "last_note": "Request chased by Aditya. Internal discussion requested with Vanessza and Lesley to determine feasibility, required data extraction work, ownership, timescales and whether the request can be accommodated within current workloads.",
       "status": "Active",
-      "age_days": 55,
+      "age_days": 56,
       "days_open": 55
     },
     {
@@ -144,8 +144,8 @@
       "last_update": "2026-11-18",
       "last_note": "Data originally sent over is being compared with the scripts that we have available. Work in progress.",
       "status": "Active",
-      "age_days": 23,
-      "days_open": 9
+      "age_days": 31,
+      "days_open": 16
     },
     {
       "code": "NFI0217",
@@ -156,7 +156,7 @@
       "last_note": "Received enquiry FROM Cesar Terrer (MIT) requesting tree-level records, repeat measurements and plot information from NFI permanent sample plots across all available inventory cycles for global forest biomass change research. This is a substantial academic NFI data request requiring formal assessment, data-sharing agreement, and consideration of staff time and charges.",
       "responsible": "MIT",
       "status": "Active",
-      "age_days": 0,
+      "age_days": 1,
       "days_open": 0
     },
     {
@@ -168,7 +168,7 @@
       "last_note": "Dave Entwistle reviewed enquiry. Request relates to underlying NFI tree-level data, including species, DBH, tree height, crown measurements, plot/stand identifiers, stand characteristics and biomass/carbon information. Dave responded using academic research template. Requested further detail on proposed analyses and essential variables to assess feasibility and determine what level of NFI data access may be possible.",
       "responsible": "NFI",
       "status": "Active",
-      "age_days": 15,
+      "age_days": 16,
       "days_open": 15
     },
     {
@@ -180,7 +180,7 @@
       "last_note": "On the back of the publication of the FFF in Oct26, ColinH asked the question again. DanB confirmed that he has been in touch with ColinH regarding this enquire and Colin was happy with our reply.",
       "responsible": "FFF",
       "status": "Active",
-      "age_days": 446,
+      "age_days": 447,
       "days_open": 433
     },
     {
@@ -191,7 +191,7 @@
       "last_update": "2026-11-19",
       "last_note": "Still waiting on Greig's response - may be in Vanessza's inbox. Updated version has been released to Greig. Vanessza contacted Greig but no response from him yet. Wait to hear futher from Vanessza. ",
       "status": "Active",
-      "age_days": 278,
+      "age_days": 279,
       "days_open": 265
     },
     {
@@ -202,7 +202,7 @@
       "last_update": "2026-11-19",
       "last_note": "Lesley updates that the training is happening in Feb. Wait for update from Vanessza.",
       "status": "Active",
-      "age_days": 184,
+      "age_days": 185,
       "days_open": 171
     },
     {
@@ -213,7 +213,7 @@
       "last_update": "2026-11-19",
       "last_note": "Rob: couldn't find any info around this query. David sent forecasts to Rupert - Rupert suggested a cause related to fell year = 0, but no conclusion yet. Rob to do some testing.",
       "status": "Active",
-      "age_days": 162,
+      "age_days": 163,
       "days_open": 149
     },
     {
@@ -224,7 +224,7 @@
       "last_update": "2026-11-19",
       "last_note": "This will be discussed in the next biomass catch up on Thursday the 26th of November. ",
       "status": "Active",
-      "age_days": 156,
+      "age_days": 157,
       "days_open": 143
     },
     {
@@ -235,7 +235,7 @@
       "last_update": "2026-11-18",
       "last_note": "Lesley confirms that Shweta's numbers look fine, although need to get the species proportions from stocked area rather than woodland area. Need to confirm that this covers both public and private forestry and then write a reply and send to Andrew.",
       "status": "Active",
-      "age_days": 58,
+      "age_days": 59,
       "days_open": 44
     },
     {
@@ -246,7 +246,7 @@
       "last_update": "2026-11-19",
       "last_note": "Guy's follow up questions need to be dealt with, potentially with some test data. Questions are currently with Lesley. Rob to work through these questions with Karolina once set up complete. ",
       "status": "Completed",
-      "age_days": 75,
+      "age_days": 76,
       "days_open": 62
     },
     {
@@ -257,7 +257,7 @@
       "last_update": "2026-11-19",
       "last_note": "Lesley to chat with Rob and Vanessza. Chris Tracey's district in Scotland. Lesley to find user instructions. Maximum discounted revenue forecasts.",
       "status": "Active",
-      "age_days": 13,
+      "age_days": 14,
       "days_open": 0
     },
     {
@@ -268,7 +268,7 @@
       "last_update": "2026-12-02",
       "last_note": "Request logged.",
       "status": "Active",
-      "age_days": 1,
+      "age_days": 2,
       "days_open": 1
     },
     {
@@ -276,11 +276,11 @@
       "user": "Tom Locatelli",
       "title": "SCDB historic data request",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request",
-      "last_update": "2026-11-17",
-      "last_note": "Work postponed until start of December",
+      "last_update": "2026-12-02",
+      "last_note": "No progress currently.",
       "status": "Active",
-      "age_days": 56,
-      "days_open": 41
+      "age_days": 57,
+      "days_open": 56
     },
     {
       "code": "TOW0034",
@@ -290,7 +290,7 @@
       "last_update": "2026-11-19",
       "last_note": "Dave checking in with VeraC.",
       "status": "Active",
-      "age_days": 110,
+      "age_days": 111,
       "days_open": 97
     }
   ],
@@ -775,7 +775,7 @@
         },
         {
           "date": "2026-12-01",
-          "text": "Updated Mirabelle with some information around CCF that we have. Expect to close if nothing comes back"
+          "text": "Updated Sonia based on Mirabelle's input, with some information around CCF that we have. Expect to close if nothing comes back."
         }
       ]
     },
@@ -819,6 +819,10 @@
         {
           "date": "2026-11-18",
           "text": "Data originally sent over is being compared with the scripts that we have available. Work in progress."
+        },
+        {
+          "date": "2026-11-02",
+          "text": "Work still in progress. Lesley to send update email to Ana Marie to show intermediary progress."
         }
       ]
     },
@@ -1286,7 +1290,11 @@
         },
         {
           "date": "2026-11-17",
-          "text": "Work postponed until start of December"
+          "text": "Work postponed until start of December."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "No progress currently."
         }
       ]
     },
@@ -1562,5 +1570,5 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/TOW0034 - Naomi Mervin - FS - Regional breakdown by MCA"
     }
   ],
-  "exported_at": "2026-12-02 13:01:20"
+  "exported_at": "2026-12-03 09:01:30"
 }
