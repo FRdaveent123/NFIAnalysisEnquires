@@ -5,24 +5,24 @@
       "user": "Mark Stevenson",
       "title": "FS - Change in composition on PAWs sites",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0041 - Mark Stevenson - FS - Change in composition on PAWs sites",
-      "last_update": "2026-09-09",
-      "last_note": "CB spoke to Vera and she is going to pass this work onto Niamh (NG) who will be working on it in the next couple weeks. Using the on_hold status until then.",
-      "responsible": "CB",
+      "last_update": "2026-12-03",
+      "last_note": "NG in data analysis stages. To show VC current results this week.",
+      "responsible": "NG",
       "status": "Active",
-      "age_days": 272,
-      "days_open": 187
+      "age_days": 276,
+      "days_open": 272
     },
     {
       "code": "MAP0047",
       "user": "Archer the Manor",
       "title": "Error in Mapping",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0047 - Archer the Manor - Error in Mapping",
-      "last_update": "2026-11-19",
-      "last_note": "email from Forest services requesting info on the area for the inspection, replied. AD",
-      "responsible": "AD",
-      "status": "Active",
-      "age_days": 160,
-      "days_open": 146
+      "last_update": "2026-12-04",
+      "last_note": "reply received from James/FS with map from Forester showing the land parcels - use as reference for updating the NFI for the area in question. Will close ticket once update is complete. AD",
+      "responsible": "FS",
+      "status": "Completed",
+      "age_days": 164,
+      "days_open": 161
     },
     {
       "code": "MAP0054",
@@ -33,7 +33,7 @@
       "last_note": "DavidH acknowledged receipt of email. Will close ticket once SF sends the data for the second area. AnaD",
       "responsible": "SF",
       "status": "Active",
-      "age_days": 31,
+      "age_days": 35,
       "days_open": 18
     },
     {
@@ -44,7 +44,7 @@
       "last_update": "2026-10-08",
       "last_note": "Ongoing",
       "status": "Active",
-      "age_days": 323,
+      "age_days": 327,
       "days_open": 267
     },
     {
@@ -56,7 +56,7 @@
       "last_note": "Chloe M wrote data sharing licence agreement and shared with Harold and Gert-Jan for signing before upload of data. ",
       "responsible": "M",
       "status": "Active",
-      "age_days": 210,
+      "age_days": 214,
       "days_open": 196
     },
     {
@@ -67,7 +67,7 @@
       "last_update": "2026-12-03",
       "last_note": "Dave to update Alex wtih a timeline.",
       "status": "Active",
-      "age_days": 160,
+      "age_days": 164,
       "days_open": 160
     },
     {
@@ -78,7 +78,7 @@
       "last_update": "2026-11-05",
       "last_note": "Dave, Lesley, Vanessza to hold a meeting on Biomass. Dave to plan meeting in. ",
       "status": "Meeting Arranged",
-      "age_days": 66,
+      "age_days": 70,
       "days_open": 38
     },
     {
@@ -90,7 +90,7 @@
       "last_note": "Updated Sonia based on Mirabelle's input, with some information around CCF that we have. Expect to close if nothing comes back.",
       "responsible": "CCF",
       "status": "Active",
-      "age_days": 66,
+      "age_days": 70,
       "days_open": 64
     },
     {
@@ -101,7 +101,7 @@
       "last_update": "2026-12-02",
       "last_note": "Request chased by Aditya. Internal discussion requested with Vanessza and Lesley to determine feasibility, required data extraction work, ownership, timescales and whether the request can be accommodated within current workloads.",
       "status": "Active",
-      "age_days": 56,
+      "age_days": 60,
       "days_open": 55
     },
     {
@@ -120,7 +120,7 @@
       "last_update": "2026-11-18",
       "last_note": "Data originally sent over is being compared with the scripts that we have available. Work in progress.",
       "status": "Active",
-      "age_days": 31,
+      "age_days": 35,
       "days_open": 16
     },
     {
@@ -132,7 +132,7 @@
       "last_note": "Received enquiry FROM Cesar Terrer (MIT) requesting tree-level records, repeat measurements and plot information from NFI permanent sample plots across all available inventory cycles for global forest biomass change research. This is a substantial academic NFI data request requiring formal assessment, data-sharing agreement, and consideration of staff time and charges.",
       "responsible": "MIT",
       "status": "Active",
-      "age_days": 1,
+      "age_days": 5,
       "days_open": 0
     },
     {
@@ -144,7 +144,7 @@
       "last_note": "Dave Entwistle reviewed enquiry. Request relates to underlying NFI tree-level data, including species, DBH, tree height, crown measurements, plot/stand identifiers, stand characteristics and biomass/carbon information. Dave responded using academic research template. Requested further detail on proposed analyses and essential variables to assess feasibility and determine what level of NFI data access may be possible.",
       "responsible": "NFI",
       "status": "Active",
-      "age_days": 16,
+      "age_days": 20,
       "days_open": 15
     },
     {
@@ -156,7 +156,7 @@
       "last_note": "On the back of the publication of the FFF in Oct26, ColinH asked the question again. DanB confirmed that he has been in touch with ColinH regarding this enquire and Colin was happy with our reply.",
       "responsible": "FFF",
       "status": "Active",
-      "age_days": 447,
+      "age_days": 451,
       "days_open": 433
     },
     {
@@ -167,7 +167,7 @@
       "last_update": "2026-12-03",
       "last_note": "No response from Greg.",
       "status": "Active",
-      "age_days": 279,
+      "age_days": 283,
       "days_open": 279
     },
     {
@@ -178,7 +178,7 @@
       "last_update": "2026-12-03",
       "last_note": "No updates, this is on hold until the new year.",
       "status": "On Hold",
-      "age_days": 185,
+      "age_days": 189,
       "days_open": 185
     },
     {
@@ -189,7 +189,7 @@
       "last_update": "2026-12-03",
       "last_note": "This work still ongoing.",
       "status": "Active",
-      "age_days": 163,
+      "age_days": 167,
       "days_open": 163
     },
     {
@@ -200,7 +200,7 @@
       "last_update": "2026-12-03",
       "last_note": "Internal meeting planned.",
       "status": "Meeting Arranged",
-      "age_days": 157,
+      "age_days": 161,
       "days_open": 157
     },
     {
@@ -211,7 +211,7 @@
       "last_update": "2026-12-03",
       "last_note": "Lesley to send an update to Andrew.",
       "status": "Active",
-      "age_days": 59,
+      "age_days": 63,
       "days_open": 59
     },
     {
@@ -222,7 +222,7 @@
       "last_update": "2026-12-03",
       "last_note": "Lesley to pass on Guy's follow up questions to Rob/ Karolina.",
       "status": "Active",
-      "age_days": 76,
+      "age_days": 80,
       "days_open": 76
     },
     {
@@ -233,7 +233,7 @@
       "last_update": "2026-12-03",
       "last_note": "Internal meeting planned: Lesley, Rob.",
       "status": "Meeting Arranged",
-      "age_days": 31,
+      "age_days": 35,
       "days_open": 31
     },
     {
@@ -244,7 +244,7 @@
       "last_update": "2026-12-03",
       "last_note": "This will need to be passed out but with Lesley in the first instance. Some investigation of our existing materials are required. ",
       "status": "Active",
-      "age_days": 2,
+      "age_days": 6,
       "days_open": 2
     },
     {
@@ -255,7 +255,7 @@
       "last_update": "2026-12-02",
       "last_note": "No progress currently. This should be done on a virtual machine. Dave to put in a meeting with Karolina, Rob.",
       "status": "Meeting Arranged",
-      "age_days": 57,
+      "age_days": 61,
       "days_open": 56
     }
   ],
@@ -309,6 +309,10 @@
         {
           "date": "2026-09-09",
           "text": "CB spoke to Vera and she is going to pass this work onto Niamh (NG) who will be working on it in the next couple weeks. Using the on_hold status until then."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "NG in data analysis stages. To show VC current results this week."
         }
       ]
     },
@@ -380,7 +384,15 @@
         },
         {
           "date": "2026-11-19",
-          "text": "email from Forest services requesting info on the area for the inspection, replied. AD"
+          "text": "email from Forest services/ James Sharp, requesting info on the area for the inspection, replied with screenshot and details on the issue. AD"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "emailed James/ FS for an update, he replied the inspection is actually for a neighbouring farm but confirmed the polygon we hold for the Archer area is incorrect; requester further info, possibly a RLR map. Call with Vera - once we receive the map the NFI can finally be updated. AD"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "reply received from James/FS with map from Forester showing the land parcels - use as reference for updating the NFI for the area in question. Will close ticket once update is complete. AD"
         }
       ]
     },
@@ -1416,5 +1428,5 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request"
     }
   ],
-  "exported_at": "2026-12-03 13:01:24"
+  "exported_at": "2026-12-07 13:01:26"
 }
