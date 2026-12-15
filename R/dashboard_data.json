@@ -5,47 +5,24 @@
       "user": "Mark Stevenson",
       "title": "FS - Change in composition on PAWs sites",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0041 - Mark Stevenson - FS - Change in composition on PAWs sites",
-      "last_update": "2026-12-03",
-      "last_note": "NG in data analysis stages. To show VC current results this week.",
-      "responsible": "NG",
+      "last_update": "2026-12-15",
+      "last_note": "Still in progress, with Niamh. AD",
+      "responsible": "AD",
       "status": "Active",
       "age_days": 284,
-      "days_open": 272
-    },
-    {
-      "code": "MAP0047",
-      "user": "Archer the Manor",
-      "title": "Error in Mapping",
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0047 - Archer the Manor - Error in Mapping",
-      "last_update": "2026-12-04",
-      "last_note": "reply received from James/FS with map from Forester showing the land parcels - use as reference for updating the NFI for the area in question. Will close ticket once update is complete. AD",
-      "responsible": "FS",
-      "status": "Completed",
-      "age_days": 172,
-      "days_open": 161
+      "days_open": 284
     },
     {
       "code": "MAP0054",
       "user": "David Hetherington",
       "title": "Cairngorms National Park - New planting data",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0054 - David Hetherington - Cairngorms National Park - New planting data",
-      "last_update": "2026-11-20",
-      "last_note": "DavidH acknowledged receipt of email. Will close ticket once SF sends the data for the second area. AnaD",
+      "last_update": "2026-12-15",
+      "last_note": "no updates from SF. AnaD",
       "responsible": "SF",
       "status": "Active",
       "age_days": 43,
-      "days_open": 18
-    },
-    {
-      "code": "NCEA0009",
-      "user": "Pippa Langford",
-      "title": "NE - People Counter",
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NCEA0009 - Pippa Langford - NE - People Counter",
-      "last_update": "2026-12-15",
-      "last_note": "VeraC followed up with SheilaW and DarrenM to request the signed data sharing agreement.",
-      "status": "Active",
-      "age_days": 32,
-      "days_open": 32
+      "days_open": 43
     },
     {
       "code": "NFI0184",
@@ -332,86 +309,10 @@
         {
           "date": "2026-12-03",
           "text": "NG in data analysis stages. To show VC current results this week."
-        }
-      ]
-    },
-    "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0047 - Archer the Manor - Error in Mapping": {
-      "timeline": [
-        {
-          "date": "2026-06-26",
-          "text": "AD reviewed area in question, 2°27'55.504\"W  51°3'5.527. Replied to client the map cannot be altered as it's Assummed woodland, GY = 2020. "
         },
         {
-          "date": "2026-06-29",
-          "text": "reply from Tim - he is the owner and confirms the grant application did not include the area highlighted; arable land only and will not be planted/ should be removed from the Woodland area. Discussed with VC - need to contact Forest services and confirm the grant scheme area before making changes to the NFI map. "
-        },
-        {
-          "date": "2026-06-29",
-          "text": "AD emailed Jordan Parker at Forest Services with the details and original data received in 2021 to confirm new planting area. "
-        },
-        {
-          "date": "2026-07-07",
-          "text": "reply from Jordan they do not have info on extent of the new planting within the area; Jordan to contact RPA and let me know the outcome. "
-        },
-        {
-          "date": "2026-07-23",
-          "text": "awaiting reply from Forest services. "
-        },
-        {
-          "date": "2026-08-06",
-          "text": "still waiting for reply from Forest services. AD"
-        },
-        {
-          "date": "2026-08-27",
-          "text": "emailed Forest services for an update. Reply received, they've not heard back from RPA. Advised to edit the area as per the OSMM layer matching the woodland extent/ potential removal."
-        },
-        {
-          "date": "2026-08-28",
-          "text": "chat with VC, best to wait for RPA; replied to Jordan "
-        },
-        {
-          "date": "2026-09-09",
-          "text": "still no update / no reply from RPA. Emailed client we cannot remove the arable land unless proof from RPA. Waiting for his respone. AD"
-        },
-        {
-          "date": "2026-09-16",
-          "text": "reply from owner with screenshots from RPA site showing arable land. Fw to VC for advice on how to proceed.AD"
-        },
-        {
-          "date": "2026-09-29",
-          "text": "chased VC for an update. AD"
-        },
-        {
-          "date": "2026-10-01",
-          "text": "chat with VC - we cannot remove the areas unless FS/ RPA advise we should. Emailed FS to request on update on their communication with RPA. Replied to client with the update. AD"
-        },
-        {
-          "date": "2026-10-01",
-          "text": "reply from client he is not directly affected by the issue and expressed concern that 2 gov bodies do not have matching information. AD"
-        },
-        {
-          "date": "2026-10-23",
-          "text": "emailed RPA to request clarification regarding the mismatch. AD"
-        },
-        {
-          "date": "2026-11-02",
-          "text": "emailed RPA again. AD"
-        },
-        {
-          "date": "2026-11-17",
-          "text": "reply from RPA, FC will conduct an inspection. Requested further clarification why the discrepancy between what the RPA website shows (area split into wooodland and arable and other land ), and the single polygon we received. AD"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "email from Forest services/ James Sharp, requesting info on the area for the inspection, replied with screenshot and details on the issue. AD"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "emailed James/ FS for an update, he replied the inspection is actually for a neighbouring farm but confirmed the polygon we hold for the Archer area is incorrect; requester further info, possibly a RLR map. Call with Vera - once we receive the map the NFI can finally be updated. AD"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "reply received from James/FS with map from Forester showing the land parcels - use as reference for updating the NFI for the area in question. Will close ticket once update is complete. AD"
+          "date": "2026-12-15",
+          "text": "Still in progress, with Niamh. AD"
         }
       ]
     },
@@ -436,30 +337,10 @@
         {
           "date": "2026-11-20",
           "text": "DavidH acknowledged receipt of email. Will close ticket once SF sends the data for the second area. AnaD"
-        }
-      ]
-    },
-    "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NCEA0009 - Pippa Langford - NE - People Counter": {
-      "timeline": [
-        {
-          "date": "2026-11-13",
-          "text": "The data sharing agreement has been finalised, and we are awaiting a signed copy from Pippa Langford."
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Helen Slater confirmed which data they would like to share with Pippa under the data sharing agreement."
-        },
-        {
-          "date": "2026-12-03",
-          "text": "NiamhG is reviwieng the data provided by Helen Slater"
-        },
-        {
-          "date": "2026-12-07",
-          "text": "Following the review, VeraC and ChloeM agreed that the data could be shared in its current format."
         },
         {
           "date": "2026-12-15",
-          "text": "VeraC followed up with SheilaW and DarrenM to request the signed data sharing agreement."
+          "text": "no updates from SF. AnaD"
         }
       ]
     },
@@ -1276,18 +1157,9 @@
       "Chargeable (Y/N)": "(Y/N): N",
       "Organisation": "FC",
       "Job Code": "",
-      "StatusID": "5",
+      "StatusID": "2",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0041 - Mark Stevenson - FS - Change in composition on PAWs sites"
-    },
-    {
-      "Owner (initials)": "(initials): Ana Dragalina",
-      "Chargeable (Y/N)": "(Y/N): N",
-      "Organisation": "Individual",
-      "Job Code": "190007 - 1001 - FIS advice and support",
-      "StatusID": "4",
-      "Time Spent (number counting days)": "(number counting days):",
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0047 - Archer the Manor - Error in Mapping"
     },
     {
       "Owner (initials)": "(initials): Ana Dragalina",
@@ -1297,15 +1169,6 @@
       "StatusID": "2",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0054 - David Hetherington - Cairngorms National Park - New planting data"
-    },
-    {
-      "Owner (initials)": "Vera Correia",
-      "Chargeable (Y/N)": "(Y/N):N",
-      "Organisation": "Natural Engalnd via NCEA",
-      "Job Code": "",
-      "StatusID": "",
-      "Time Spent (number counting days)": "(number counting days):",
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NCEA0009 - Pippa Langford - NE - People Counter"
     },
     {
       "Owner (initials)": "(initials): Vera Correia",
@@ -1490,5 +1353,5 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request"
     }
   ],
-  "exported_at": "2026-12-15 09:05:23"
+  "exported_at": "2026-12-15 13:01:47"
 }
