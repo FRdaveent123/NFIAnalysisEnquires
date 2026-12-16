@@ -25,6 +25,17 @@
       "days_open": 43
     },
     {
+      "code": "MAP0055",
+      "user": "Alex Gilham",
+      "title": "Missing woodland SK 6068 4506",
+      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0055 - Alex Gilham - Missing woodland SK 6068 4506",
+      "last_update": "2026-12-16",
+      "last_note": "missing woodland, to be added to the NFI 2026; only a section of the area due to NFI mapping rules. AD",
+      "responsible": "NFI",
+      "status": "Active",
+      "age_days": 0
+    },
+    {
       "code": "NFI0184",
       "user": "Andy Burt",
       "title": "Silvera - NFI squares data",
@@ -349,6 +360,14 @@
         {
           "date": "2026-12-15",
           "text": "no updates from SF. AnaD"
+        }
+      ]
+    },
+    "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0055 - Alex Gilham - Missing woodland SK 6068 4506": {
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "text": "missing woodland, to be added to the NFI 2026; only a section of the area due to NFI mapping rules. AD"
         }
       ]
     },
@@ -1177,9 +1196,18 @@
       "Chargeable (Y/N)": "(Y/N): N",
       "Organisation": "Cairngorms National Park",
       "Job Code": "190007 - 1001 - FIS advice and support",
-      "StatusID": "2",
+      "StatusID": "5",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0054 - David Hetherington - Cairngorms National Park - New planting data"
+    },
+    {
+      "Owner (initials)": "Ana Dragalina ",
+      "Chargeable (Y/N)": "(Y/N): N",
+      "Organisation": "Forestry Commission",
+      "Job Code": "190007 - 1001 - FIS advice and support",
+      "StatusID": "4",
+      "Time Spent (number counting days)": "(number counting days):",
+      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/MAP0055 - Alex Gilham - Missing woodland SK 6068 4506"
     },
     {
       "Owner (initials)": "(initials): Vera Correia",
@@ -1373,5 +1401,5 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request"
     }
   ],
-  "exported_at": "2026-12-16 09:01:13"
+  "exported_at": "2026-12-16 11:28:50"
 }
