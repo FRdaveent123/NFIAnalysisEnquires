@@ -39,6 +39,12 @@ on.exit({
 # 1. Build core dataframe
 # -------------------------------------------------------------------
 df <- build_request_data(root_path, closed_request = TRUE)
+# TEMPORARY: Only include requests closed in the last 330 days
+df <- df %>%
+  filter(
+    as.Date(closed_date) >= Sys.Date() - 330,
+    as.Date(closed_date) <= Sys.Date()
+  )
 
 if (!"path" %in% names(df)) {
   stop("build_request_data() did not return a 'path' column")

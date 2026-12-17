@@ -40,12 +40,12 @@
       "user": "Harald Bugmann",
       "title": "EU project Wildcard",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0196 - Harald Bugmann - EU project Wildcard",
-      "last_update": "2026-12-14",
-      "last_note": "Chloe M has since shared climate and nfi data with Samuel, and answered a follow up question about treee species.",
-      "responsible": "M",
+      "last_update": "2026-12-16",
+      "last_note": "Samuel has now shared the data with Max, and he has got in touch to say thank you for this and the UK's support in this project.",
+      "responsible": "UK",
       "status": "Active",
       "age_days": 224,
-      "days_open": 221
+      "days_open": 223
     },
     {
       "code": "NFI0200",
@@ -70,25 +70,15 @@
       "days_open": 38
     },
     {
-      "code": "NFI0211",
-      "user": "Sonia Lorenzo",
-      "title": "Total area managed by CCF",
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0211 - Sonia Lorenzo - Total area managed by CCF",
-      "last_update": "2026-12-17",
-      "last_note": "Closing ticket.",
-      "status": "Active",
-      "age_days": 80
-    },
-    {
       "code": "NFI0214",
       "user": "Aditya Ganesh",
       "title": "Czech Uni - Douglas-fir field data request",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0214 - Aditya Ganesh - Czech Uni - Douglas-fir field data request",
-      "last_update": "2026-12-02",
-      "last_note": "Request chased by Aditya. Internal discussion requested with Vanessza and Lesley to determine feasibility, required data extraction work, ownership, timescales and whether the request can be accommodated within current workloads.",
+      "last_update": "2026-12-17",
+      "last_note": "No update.",
       "status": "Active",
       "age_days": 70,
-      "days_open": 55
+      "days_open": 70
     },
     {
       "code": "NFI0215",
@@ -103,35 +93,33 @@
       "user": "Ana Maria Pachego",
       "title": "Biomass Calculations",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0216 - Ana Maria Pachego - Biomass Calculations",
-      "last_update": "2026-11-18",
-      "last_note": "Data originally sent over is being compared with the scripts that we have available. Work in progress.",
+      "last_update": "2026-12-17",
+      "last_note": "No update",
       "status": "Active",
       "age_days": 45,
-      "days_open": 16
+      "days_open": 45
     },
     {
       "code": "NFI0217",
       "user": "Cesar Terrer",
       "title": "MIT - Permament Sample Plot Data Request",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0217 - Cesar Terrer - MIT - Permament Sample Plot Data Request",
-      "last_update": "2026-12-02",
-      "last_note": "Received enquiry FROM Cesar Terrer (MIT) requesting tree-level records, repeat measurements and plot information from NFI permanent sample plots across all available inventory cycles for global forest biomass change research. This is a substantial academic NFI data request requiring formal assessment, data-sharing agreement, and consideration of staff time and charges.",
-      "responsible": "MIT",
+      "last_update": "2026-12-17",
+      "last_note": "No response yet from Cesar. ",
       "status": "Active",
       "age_days": 15,
-      "days_open": 0
+      "days_open": 15
     },
     {
       "code": "NFI0218",
       "user": "Oscar Griffin",
       "title": "University of Exeter - Tree level Data Request",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0218 - Oscar Griffin - University of Exeter - Tree level Data Request",
-      "last_update": "2026-12-02",
-      "last_note": "Dave Entwistle reviewed enquiry. Request relates to underlying NFI tree-level data, including species, DBH, tree height, crown measurements, plot/stand identifiers, stand characteristics and biomass/carbon information. Dave responded using academic research template. Requested further detail on proposed analyses and essential variables to assess feasibility and determine what level of NFI data access may be possible.",
-      "responsible": "NFI",
+      "last_update": "2026-12-17",
+      "last_note": "No update yet from Oscar. ",
       "status": "Active",
       "age_days": 30,
-      "days_open": 15
+      "days_open": 30
     },
     {
       "code": "PF0054",
@@ -246,19 +234,22 @@
       "user": "Rupert Bentley Walls",
       "title": "Suffolk CC - Feedback on Trees Outside Woodland (TOW) Map Version 1 vs. Version 2",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/RS0062 - Rupert Bentley Walls - Suffolk CC - Feedback on Trees Outside Woodland (TOW) Map Version 1 vs. Version 2",
-      "last_note": "No ReadMe.txt",
-      "status": "No Data"
+      "last_update": "2026-12-08",
+      "last_note": "CStrong replied saying he would pass he thoughts onto the team, we're just waiting on some example of merged treees from RBWells ",
+      "status": "Active",
+      "age_days": 16,
+      "days_open": 7
     },
     {
       "code": "SCDB0019",
       "user": "Tom Locatelli",
       "title": "SCDB historic data request",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request",
-      "last_update": "2026-12-02",
-      "last_note": "No progress currently. This should be done on a virtual machine. Dave to put in a meeting with Karolina, Rob.",
-      "status": "Meeting Arranged",
+      "last_update": "2026-12-15",
+      "last_note": "Karolina completed work. Dave reviewed and Data sent to Tom. Will close next session.",
+      "status": "Completed",
       "age_days": 71,
-      "days_open": 56
+      "days_open": 69
     }
   ],
   "timeline_cache": {
@@ -490,7 +481,11 @@
         },
         {
           "date": "2026-12-14",
-          "text": "Chloe M has since shared climate and nfi data with Samuel, and answered a follow up question about treee species."
+          "text": "Chloe M has since shared climate and nfi data with Samuel, and answered a follow up question about tree species."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Samuel has now shared the data with Max, and he has got in touch to say thank you for this and the UK's support in this project."
         }
       ]
     },
@@ -570,9 +565,6 @@
         }
       ]
     },
-    "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0211 - Sonia Lorenzo - Total area managed by CCF": {
-      "timeline": []
-    },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0214 - Aditya Ganesh - Czech Uni - Douglas-fir field data request": {
       "timeline": [
         {
@@ -598,6 +590,10 @@
         {
           "date": "2026-12-02",
           "text": "Awaiting internal guidance before providing further update to requester."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "No update."
         }
       ]
     },
@@ -617,6 +613,10 @@
         {
           "date": "2026-11-02",
           "text": "Work still in progress. Lesley to send update email to Ana Marie to show intermediary progress."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "No update"
         }
       ]
     },
@@ -629,6 +629,10 @@
         {
           "date": "2026-12-02",
           "text": "DE Responded with NFI data request process and requested completion of data request form. Advised that due to the scale of the request, assessment and fulfilment would require significant staff resources. Awaiting client response."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "No response yet from Cesar. "
         }
       ]
     },
@@ -641,6 +645,10 @@
         {
           "date": "2026-12-02",
           "text": "Dave Entwistle reviewed enquiry. Request relates to underlying NFI tree-level data, including species, DBH, tree height, crown measurements, plot/stand identifiers, stand characteristics and biomass/carbon information. Dave responded using academic research template. Requested further detail on proposed analyses and essential variables to assess feasibility and determine what level of NFI data access may be possible."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "No update yet from Oscar. "
         }
       ]
     },
@@ -1092,7 +1100,24 @@
       "timeline": []
     },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/RS0062 - Rupert Bentley Walls - Suffolk CC - Feedback on Trees Outside Woodland (TOW) Map Version 1 vs. Version 2": {
-      "timeline": []
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "text": "Email has been logged and an acknowledgement email has been sent passed onto CS."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "CStrong sent RBWells a response regarding the difference between V1 and 2"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "RBWells sent a further response regarding the functionality he was missing"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "CStrong replied saying he would pass he thoughts onto the team, we're just waiting on some example of merged treees from RBWells "
+        }
+      ]
     },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request": {
       "timeline": [
@@ -1131,6 +1156,10 @@
         {
           "date": "2026-12-02",
           "text": "No progress currently. This should be done on a virtual machine. Dave to put in a meeting with Karolina, Rob."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Karolina completed work. Dave reviewed and Data sent to Tom. Will close next session."
         }
       ]
     }
@@ -1189,9 +1218,6 @@
       "StatusID": "3",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0209 - Scott Dearden - biomass estimates"
-    },
-    {
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0211 - Sonia Lorenzo - Total area managed by CCF"
     },
     {
       "Owner (initials)": "(initials): Dave Entwistle",
@@ -1322,11 +1348,11 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0104 - Andy Leitch - 50-yr Softwood Queries"
     },
     {
-      "Owner (initials)": "",
-      "Chargeable (Y/N)": "(Y/N): ",
+      "Owner (initials)": "CL",
+      "Chargeable (Y/N)": "(Y/N): N",
       "Organisation": "",
       "Job Code": "",
-      "StatusID": "",
+      "StatusID": "1",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/RS0062 - Rupert Bentley Walls - Suffolk CC - Feedback on Trees Outside Woodland (TOW) Map Version 1 vs. Version 2"
     },
@@ -1335,10 +1361,10 @@
       "Chargeable (Y/N)": "(Y/N): N",
       "Organisation": "Internal",
       "Job Code": "",
-      "StatusID": "5",
+      "StatusID": "4",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request"
     }
   ],
-  "exported_at": "2026-12-17 09:01:06"
+  "exported_at": "2026-12-17 09:26:43"
 }
