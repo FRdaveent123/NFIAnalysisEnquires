@@ -129,7 +129,7 @@
       "title": "SCDB vs NFI",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0054 - FLS Colin Hossack - SCDB vs NFI",
       "last_update": "2026-12-17",
-      "last_note": "AnaD completed DESNZ task 9 Phase 1. It is in review with Vera. Rob/ Vera to discuss seperating out ticket if needed.",
+      "last_note": "AnaD completed DESNZ task 9 Phase 1. It is in review with Vera. Rob/ Vera may meed to discuss seperating out ticket into two.",
       "status": "Completed",
       "age_days": 461,
       "days_open": 461
@@ -168,26 +168,15 @@
       "days_open": 163
     },
     {
-      "code": "PF0090",
-      "user": "FR Lesley",
-      "title": "Height measurements in GS",
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0090 - FR Lesley - Height measurements in GS",
-      "last_update": "2026-12-03",
-      "last_note": "Internal meeting planned.",
-      "status": "Meeting Arranged",
-      "age_days": 171,
-      "days_open": 157
-    },
-    {
       "code": "PF0098",
       "user": "Andrew Weatherall",
       "title": "Sitka spruce in Scotland",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0098 - Andrew Weatherall - Sitka spruce in Scotland",
-      "last_update": "2026-12-03",
-      "last_note": "Lesley to send an update to Andrew.",
+      "last_update": "2026-12-17",
+      "last_note": "",
       "status": "Active",
       "age_days": 73,
-      "days_open": 59
+      "days_open": 73
     },
     {
       "code": "PF0099",
@@ -205,11 +194,12 @@
       "user": "Colin Hossack",
       "title": "Economic forecast",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0100 - Colin Hossack - Economic forecast",
-      "last_update": "2026-12-03",
-      "last_note": "Internal meeting planned: Lesley, Rob.",
-      "status": "Meeting Arranged",
+      "last_update": "2026-12-17",
+      "last_note": "Vanessza to determine how we use the PF Development code for this.",
+      "responsible": "PF",
+      "status": "Active",
       "age_days": 45,
-      "days_open": 31
+      "days_open": 45
     },
     {
       "code": "PF0101",
@@ -217,7 +207,7 @@
       "title": "ONS - Standing volume prior to 2012",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0101 - Alice Blunden - ONS - Standing volume prior to 2012",
       "last_update": "2026-12-03",
-      "last_note": "This will need to be passed out but with Lesley in the first instance. Some investigation of our existing materials are required. ",
+      "last_note": "This will need to be passed out but with Lesley in the first instance. Some investigation of our existing materials are required.",
       "status": "Active",
       "age_days": 16,
       "days_open": 2
@@ -227,8 +217,11 @@
       "user": "Andy Leitch",
       "title": "50-yr Softwood Queries",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0104 - Andy Leitch - 50-yr Softwood Queries",
-      "last_note": "No ReadMe.txt",
-      "status": "No Data"
+      "last_update": "2026-12-16",
+      "last_note": "RG has done handover with KY to do some charts for the public sector stocked area 50-yr softwood forecasts",
+      "responsible": "RG",
+      "status": "Completed",
+      "age_days": 1
     },
     {
       "code": "RS0062",
@@ -251,6 +244,14 @@
       "status": "Completed",
       "age_days": 71,
       "days_open": 69
+    },
+    {
+      "code": "SCDB0020",
+      "user": "James Hitchcock",
+      "title": "FR - SCDB field survey date",
+      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0020 - James Hitchcock - FR - SCDB field survey date",
+      "last_note": "No ReadMe.txt",
+      "status": "No Data"
     }
   ],
   "timeline_cache": {
@@ -978,42 +979,6 @@
         }
       ]
     },
-    "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0090 - FR Lesley - Height measurements in GS": {
-      "timeline": [
-        {
-          "date": "2026-06-29",
-          "text": "LH reported that there is work to do to understand how height and volume are calculated in GS calc, possibly impacting Cycle 3 work"
-        },
-        {
-          "date": "2026-08-27",
-          "text": "Ask LH to exact problem statement."
-        },
-        {
-          "date": "2026-09-10",
-          "text": "DB and SD found some documentation. Need to show these to LH. DB/SD to write summary for LH."
-        },
-        {
-          "date": "2026-09-29",
-          "text": "Db wrote to lesley et al. there has been a change from tariffing to single tree measures in c2. Some spec docs are out of date. With LH to decide if more needs doing.  Assigning to SD. Then after 8th to VCK"
-        },
-        {
-          "date": "2026-10-08",
-          "text": "Put on hold while other higher priorities."
-        },
-        {
-          "date": "2026-11-05",
-          "text": "This request to be discussed during the Biomass internal meeting (Dave, Vanessza, Lesley)."
-        },
-        {
-          "date": "2026-11-19",
-          "text": "This will be discussed in the next biomass catch up on Thursday the 26th of November."
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Internal meeting planned."
-        }
-      ]
-    },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0098 - Andrew Weatherall - Sitka spruce in Scotland": {
       "timeline": [
         {
@@ -1039,6 +1004,10 @@
         {
           "date": "2026-12-03",
           "text": "Lesley to send an update to Andrew."
+        },
+        {
+          "date": "2026-12-17",
+          "text": ""
         }
       ]
     },
@@ -1091,6 +1060,10 @@
         {
           "date": "2026-12-03",
           "text": "Internal meeting planned: Lesley, Rob."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Vanessza to determine how we use the PF Development code for this."
         }
       ]
     },
@@ -1106,12 +1079,17 @@
         },
         {
           "date": "2026-12-03",
-          "text": "This will need to be passed out but with Lesley in the first instance. Some investigation of our existing materials are required. "
+          "text": "This will need to be passed out but with Lesley in the first instance. Some investigation of our existing materials are required."
         }
       ]
     },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0104 - Andy Leitch - 50-yr Softwood Queries": {
-      "timeline": []
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "text": "RG has done handover with KY to do some charts for the public sector stocked area 50-yr softwood forecasts"
+        }
+      ]
     },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/RS0062 - Rupert Bentley Walls - Suffolk CC - Feedback on Trees Outside Woodland (TOW) Map Version 1 vs. Version 2": {
       "timeline": [
@@ -1176,6 +1154,9 @@
           "text": "Karolina completed work. Dave reviewed and Data sent to Tom. Will close next session."
         }
       ]
+    },
+    "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0020 - James Hitchcock - FR - SCDB field survey date": {
+      "timeline": []
     }
   },
   "header_meta": [
@@ -1314,15 +1295,6 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0089 - FE Ben Robinson - 50-year Forecast PAWS"
     },
     {
-      "Owner (initials)": "(initials): Dave Entwistle",
-      "Chargeable (Y/N)": "(Y/N): N",
-      "Organisation": "FR",
-      "Job Code": "",
-      "StatusID": "3",
-      "Time Spent (number counting days)": "(number counting days):",
-      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0090 - FR Lesley - Height measurements in GS"
-    },
-    {
       "Owner (initials)": "(initials): Lesley Halsall",
       "Chargeable (Y/N)": "(Y/N): N",
       "Organisation": "RSPB",
@@ -1359,6 +1331,12 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0101 - Alice Blunden - ONS - Standing volume prior to 2012"
     },
     {
+      "Owner (initials)": "RG / KY",
+      "Chargeable (Y/N)": "(Y/N): ",
+      "Organisation": "",
+      "Job Code": "",
+      "StatusID": "2",
+      "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0104 - Andy Leitch - 50-yr Softwood Queries"
     },
     {
@@ -1378,7 +1356,16 @@
       "StatusID": "4",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request"
+    },
+    {
+      "Owner (initials)": "",
+      "Chargeable (Y/N)": "(Y/N): ",
+      "Organisation": "",
+      "Job Code": "",
+      "StatusID": "",
+      "Time Spent (number counting days)": "(number counting days):",
+      "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0020 - James Hitchcock - FR - SCDB field survey date"
     }
   ],
-  "exported_at": "2026-12-17 09:47:54"
+  "exported_at": "2026-12-17 13:01:23"
 }
