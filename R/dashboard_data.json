@@ -29,11 +29,11 @@
       "user": "Andy Burt",
       "title": "Silvera - NFI squares data",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0184 - Andy Burt - Silvera - NFI squares data",
-      "last_update": "2026-10-08",
-      "last_note": "Ongoing",
+      "last_update": "2026-12-17",
+      "last_note": "Dave to check with Vera",
       "status": "Active",
       "age_days": 337,
-      "days_open": 267
+      "days_open": 337
     },
     {
       "code": "NFI0196",
@@ -85,8 +85,10 @@
       "user": "John Mann",
       "title": "FS - WEC Reporting - Squares within CPIs and Rainforests",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0215 - John Mann - FS - WEC Reporting - Squares within CPIs and Rainforests",
-      "last_note": "No ReadMe.txt",
-      "status": "No Data"
+      "last_update": "2026-12-17",
+      "last_note": "No update from Kenny/ Helen.",
+      "status": "Active",
+      "age_days": 0
     },
     {
       "code": "NFI0216",
@@ -94,7 +96,7 @@
       "title": "Biomass Calculations",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0216 - Ana Maria Pachego - Biomass Calculations",
       "last_update": "2026-12-17",
-      "last_note": "No update",
+      "last_note": "No update. Dave and Lesley to discuss before Christmas.",
       "status": "Active",
       "age_days": 45,
       "days_open": 45
@@ -126,12 +128,11 @@
       "user": "FLS Colin Hossack",
       "title": "SCDB vs NFI",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/PF0054 - FLS Colin Hossack - SCDB vs NFI",
-      "last_update": "2026-11-19",
-      "last_note": "On the back of the publication of the FFF in Oct26, ColinH asked the question again. DanB confirmed that he has been in touch with ColinH regarding this enquire and Colin was happy with our reply.",
-      "responsible": "FFF",
-      "status": "Active",
+      "last_update": "2026-12-17",
+      "last_note": "AnaD completed DESNZ task 9 Phase 1. It is in review with Vera. Rob/ Vera to discuss seperating out ticket if needed.",
+      "status": "Completed",
       "age_days": 461,
-      "days_open": 433
+      "days_open": 461
     },
     {
       "code": "PF0080",
@@ -414,6 +415,10 @@
         {
           "date": "2026-10-08",
           "text": "Ongoing"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Dave to check with Vera"
         }
       ]
     },
@@ -598,7 +603,12 @@
       ]
     },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0215 - John Mann - FS - WEC Reporting - Squares within CPIs and Rainforests": {
-      "timeline": []
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "text": "No update from Kenny/ Helen."
+        }
+      ]
     },
     "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0216 - Ana Maria Pachego - Biomass Calculations": {
       "timeline": [
@@ -616,7 +626,7 @@
         },
         {
           "date": "2026-12-17",
-          "text": "No update"
+          "text": "No update. Dave and Lesley to discuss before Christmas."
         }
       ]
     },
@@ -797,6 +807,10 @@
         {
           "date": "2026-11-19",
           "text": "On the back of the publication of the FFF in Oct26, ColinH asked the question again. DanB confirmed that he has been in touch with ColinH regarding this enquire and Colin was happy with our reply."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "AnaD completed DESNZ task 9 Phase 1. It is in review with Vera. Rob/ Vera may meed to discuss seperating out ticket into two."
         }
       ]
     },
@@ -1197,7 +1211,7 @@
       "Chargeable (Y/N)": "(Y/N): TBC",
       "Organisation": "ETH Zurich",
       "Job Code": "",
-      "StatusID": "2",
+      "StatusID": "4",
       "Time Spent (number counting days)": "(number counting days):",
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/NFI0196 - Harald Bugmann - EU project Wildcard"
     },
@@ -1350,7 +1364,7 @@
     {
       "Owner (initials)": "CL",
       "Chargeable (Y/N)": "(Y/N): N",
-      "Organisation": "",
+      "Organisation": "Suffolk County Council",
       "Job Code": "",
       "StatusID": "1",
       "Time Spent (number counting days)": "(number counting days):",
@@ -1366,5 +1380,5 @@
       "path": "U:/Forest Inventory/0600_Advice_Enquiries_Support/0602_Open_Requests/SCDB0019 - Tom Locatelli - SCDB historic data request"
     }
   ],
-  "exported_at": "2026-12-17 09:26:43"
+  "exported_at": "2026-12-17 09:47:54"
 }

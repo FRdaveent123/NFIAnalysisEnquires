@@ -39,16 +39,44 @@ on.exit({
 # 1. Build core dataframe
 # -------------------------------------------------------------------
 df <- build_request_data(root_path, closed_request = TRUE)
-# TEMPORARY: Only include requests closed in the last 330 days
-df <- df %>%
-  filter(
-    as.Date(closed_date) >= Sys.Date() - 330,
-    as.Date(closed_date) <= Sys.Date()
-  )
+
 
 if (!"path" %in% names(df)) {
   stop("build_request_data() did not return a 'path' column")
 }
+
+folders <- df$path
+
+# TEMPORARY: Only include requests closed in the last 330 days
+folders <- df$path
+
+# TEMPORARY: Only include requests with a last timeline date
+# within the last 330 days
+
+last_dates <- map(folders, function(p) {
+  tl_obj <- parse_readme_safe(p)
+  
+  if (is.null(tl_obj) || is.null(tl_obj$timeline)) {
+    return(as.Date(NA))
+  }
+  
+  dates <- as.Date(tl_obj$timeline$date)
+  dates <- dates[!is.na(dates)]
+  
+  if (length(dates) == 0) {
+    return(as.Date(NA))
+  }
+  
+  max(dates)
+}) %>% as.Date()
+
+df <- df %>%
+  mutate(last_date = last_dates) %>%
+  filter(
+    !is.na(last_date),
+    last_date >= Sys.Date() - 330,
+    last_date <= Sys.Date()
+  )
 
 folders <- df$path
 
