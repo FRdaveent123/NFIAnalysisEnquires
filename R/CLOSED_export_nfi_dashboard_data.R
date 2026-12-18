@@ -45,7 +45,6 @@ if (!"path" %in% names(df)) {
   stop("build_request_data() did not return a 'path' column")
 }
 
-folders <- df$path
 
 # TEMPORARY: Only include requests closed in the last 330 days
 folders <- df$path
